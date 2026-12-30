@@ -1,0 +1,9 @@
+id: 4
+titulo: Agendamento de consultas sem conflito de horário
+descricao-curta: A recepção precisa marcar consultas sem colocar o veterinário em dois atendimentos ao mesmo tempo.
+tipo: FEATURE
+nivel: MEDIO
+tags: [regras-de-negocio, consultas, testes-de-integracao]
+java: 25
+tempo-estimado-horas: 4
+empresa: VetAmigo
